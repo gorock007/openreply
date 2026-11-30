@@ -37,6 +37,8 @@ The web app and the worker must share the same `DATABASE_URL`, the same `REDIS_U
 
 You do not need to buy a domain. Deploying the web app to Vercel gives you a free public URL like `your-app.vercel.app`, and that URL is what everything else points at: `NEXTAUTH_URL`, provider callbacks and incoming webhooks use it. If you want a custom domain later you can add one, but it is optional and you can launch without it.
 
+To run your own instance for $0 instead, on Vercel Hobby, Neon, Redis Cloud and a Google Cloud e2-micro worker, follow [Self-host for $0](self-host-free.md).
+
 Recommended split:
 
 - Web app: Vercel. You get `your-app.vercel.app` for free on deploy.

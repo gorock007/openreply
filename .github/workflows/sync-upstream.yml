@@ -1,0 +1,28 @@
+name: Sync upstream
+
+# Keeps a fork's main in step with diwenne/openreply. Never runs on upstream.
+#
+# GITHUB_TOKEN cannot change files under .github/workflows/. When an upstream
+# commit touches a workflow file this job fails; sync that one by hand, with
+# `gh repo sync <you>/openreply --branch main` on your machine or the
+# "Sync fork" button on GitHub.
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    name: Sync main from upstream
+    if: github.repository != 'diwenne/openreply'
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Sync fork
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh repo sync "${{ github.repository }}" --branch main

@@ -20,7 +20,7 @@ Usage band: <green | amber | red> — `handoffs/bin/nayo status` writes it from 
 <!-- - handoff to review: handoffs/<file>.md · migration to apply · release to cut -->
 
 ## To-do
-- (T-1) After the kit merges: send the user the sign-up checklist (Neon direct URL, Redis Cloud free, GCP e2-micro + $1 budget alert, Gmail app password, Meta app per docs/setup.md Steps 4-9); then Nayo migrates DB, sets Vercel env + deploys, user runs scripts/vm/setup-worker.sh on the VM, end-to-end LINK test. Plan approved by user 2026-11-30.
+- (T-1) Kit merged (f3ba6da). Waiting on user: sign-ups (Neon direct URL, Redis Cloud, GCP e2-micro, Gmail app password) with values in local .env. Then Nayo: Vercel import + env + deploy (migrations run in vercel-build), user runs setup-worker.sh on VM, Meta app Steps 4-9 against the vercel.app URL, end-to-end LINK test. Also tell user to enable Actions on the fork.
 <!-- - only work not done yet, in the order Nayo will do it; briefs queued behind the Claude cap go here.
      When something ships, its line comes out; if the user should check it by eye, add
      `manual test (<what>): <steps>` under Questions for the user. Dropped, retired or FYI items leave this file. -->

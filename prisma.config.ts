@@ -9,6 +9,9 @@ export default defineConfig({
     path: "prisma/migrations",
   },
   datasource: {
-    url: process.env["DATABASE_URL"],
+    // Prisma CLI only (migrations). On Neon, DATABASE_URL is the pooled
+    // (PgBouncer) URL, which Prisma Migrate cannot use; the app itself keeps
+    // the pooled URL through lib/db/client.ts.
+    url: process.env["DATABASE_URL_UNPOOLED"] ?? process.env["DATABASE_URL"],
   },
 });

@@ -43,3 +43,8 @@ next-env.d.ts
 
 /app/generated/prisma
 .gstack/
+
+# Jarvis local state
+handoffs/.jev/
+handoffs/.jarvis/
+handoffs/jarvis.local.conf

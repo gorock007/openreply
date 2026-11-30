@@ -1,0 +1,9 @@
+id: "p_openreply"
+name: "OpenReply"
+description: "Open-source, self-hosted ManyChat alternative that automatically sends Instagram DMs when someone comments a keyword on a post or reel, for creators, businesses and agencies."
+stage: "growing"
+stack: "TypeScript, Next.js, React, Tailwind, PostgreSQL, Redis, background worker, Docker"
+checks:
+  - "npm run lint"
+  - "npm run typecheck"
+  - "npm run test"

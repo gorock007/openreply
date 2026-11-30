@@ -20,7 +20,7 @@ Usage band: <green | amber | red> — `handoffs/bin/nayo status` writes it from 
 <!-- - handoff to review: handoffs/<file>.md · migration to apply · release to cut -->
 
 ## To-do
-- (T-1) Kit merged (f3ba6da). Neon done (7437aa6: Sydney ap-southeast-2, migrated; asked user whether to move it to US East). Waiting on user: sign-ups (Redis Cloud, GCP e2-micro, Gmail app password) with values in local .env. Then Nayo: Vercel import + env + deploy (migrations run in vercel-build), user runs setup-worker.sh on VM, Meta app Steps 4-9 against the vercel.app URL, end-to-end LINK test. Actions enabled on fork, sync-upstream tested OK. Local .env created (600) with generated secrets + empty slots; user sent step-by-step sign-up instructions (msg 12).
+- (T-1) Kit merged (f3ba6da). Neon done (7437aa6: Sydney ap-southeast-2, migrated; asked user whether to move it to US East). Redis Cloud done (us-east-1, noeviction; health ok with local worker). Waiting on user: sign-ups (GCP e2-micro, Gmail app password) with values in local .env. Then Nayo: Vercel import + env + deploy (migrations run in vercel-build), user runs setup-worker.sh on VM, Meta app Steps 4-9 against the vercel.app URL, end-to-end LINK test. Actions enabled on fork, sync-upstream tested OK. Local .env created (600) with generated secrets + empty slots; user sent step-by-step sign-up instructions (msg 12).
 <!-- - only work not done yet, in the order Nayo will do it; briefs queued behind the Claude cap go here.
      When something ships, its line comes out; if the user should check it by eye, add
      `manual test (<what>): <steps>` under Questions for the user. Dropped, retired or FYI items leave this file. -->
